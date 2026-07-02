@@ -1,0 +1,582 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#0d1117;
+
+    color:white;
+
+}
+
+
+
+/* ================= Navigation ================= */
+
+
+.navbar{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    align-items:center;
+
+    padding:20px 50px;
+
+    position:fixed;
+
+    top:0;
+
+    right:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    background:rgba(13,17,23,0.8);
+
+    backdrop-filter:blur(10px);
+
+}
+
+
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:15px;
+
+}
+
+
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:10px;
+
+    transition:0.3s;
+
+}
+
+
+
+.nav-links a:hover{
+
+    background:#22c55e;
+
+}
+
+
+
+.nav-links a.active{
+
+    background:#22c55e;
+
+}
+
+
+
+
+
+/* ================= Home Section ================= */
+
+
+.Home{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 10%;
+
+}
+
+
+
+.Home-content{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    width:100%;
+
+}
+
+
+
+
+/* Home Text */
+
+
+.Home-text{
+
+    flex:1;
+
+}
+
+
+
+.Home-text h1{
+
+    font-size:70px;
+
+    margin:10px 0;
+
+}
+
+
+
+.Home-text h2{
+
+    color:#22c55e;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.Home-text p{
+
+    max-width:600px;
+
+    line-height:1.7;
+
+}
+
+
+
+
+
+/* Buttons */
+
+
+.Home-buttons{
+
+    margin-top:30px;
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+
+
+.view-projects,
+.Download-cv{
+
+
+    padding:12px 25px;
+
+    border:2px solid #22c55e;
+
+    text-decoration:none;
+
+    color:white;
+
+    border-radius:10px;
+
+    transition:0.3s;
+
+}
+
+
+
+.view-projects:hover,
+.Download-cv:hover{
+
+    background:#22c55e;
+
+}
+
+
+
+
+
+/* Profile Image */
+
+
+.Home-image{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+
+
+.Home-image img{
+
+
+    width:350px;
+
+    height:350px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:5px solid #22c55e;
+
+}
+
+
+
+
+
+/* ================= General Sections ================= */
+
+
+.section{
+
+    padding:100px 10%;
+
+}
+
+
+
+.section h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    color:#22c55e;
+
+}
+
+
+
+.section p{
+
+    line-height:1.8;
+
+}
+
+
+
+
+
+/* About */
+
+
+#about p{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+
+
+
+
+/* ================= Skills ================= */
+
+
+.skills-container{
+
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+
+
+}
+
+
+
+.skill-card{
+
+
+    padding:20px 40px;
+
+    background:#161b22;
+
+    border-radius:10px;
+
+    transition:0.3s;
+
+}
+
+
+
+.skill-card:hover{
+
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+/* ================= Projects ================= */
+
+
+.project-card{
+
+
+    background:#161b22;
+
+    padding:25px;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+
+
+/* ================= Contact ================= */
+
+
+form{
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    width:60%;
+
+    margin:auto;
+
+
+}
+
+
+
+input,
+textarea{
+
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+
+
+textarea{
+
+    resize:none;
+
+    height:150px;
+
+}
+
+
+
+button{
+
+
+    padding:12px;
+
+    border:none;
+
+    background:#22c55e;
+
+    color:white;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+
+
+button:hover{
+
+    background:#16a34a;
+
+}
+
+
+
+
+
+/* ================= Mobile Responsive ================= */
+
+
+@media(max-width:768px){
+
+
+
+    /* Navigation */
+
+
+    .navbar{
+
+        justify-content:center;
+
+        padding:20px;
+
+    }
+
+
+
+    .nav-links{
+
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+
+
+
+    /* Home */
+
+
+    .Home{
+
+        padding-top:120px;
+
+    }
+
+
+
+    .Home-content{
+
+
+        flex-direction:column;
+
+        text-align:center;
+
+        gap:40px;
+
+
+    }
+
+
+
+    .Home-text h1{
+
+
+        font-size:40px;
+
+
+    }
+
+
+
+
+    .Home-text p{
+
+
+        width:100%;
+
+
+    }
+
+
+
+
+    .Home-buttons{
+
+
+        justify-content:center;
+
+
+    }
+
+
+
+
+
+    /* Image */
+
+
+    .Home-image img{
+
+
+        width:250px;
+
+        height:250px;
+
+
+    }
+
+
+
+
+    /* Sections */
+
+
+    .section{
+
+
+        padding:60px 20px;
+
+
+    }
+
+
+
+
+
+    /* Contact */
+
+
+    form{
+
+
+        width:100%;
+
+
+    }
+
+
+
+}
